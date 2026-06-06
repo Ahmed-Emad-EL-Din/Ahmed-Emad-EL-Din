@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Portfolio Showcase",
+  "description": "An interactive, fully responsive, and SEO-optimized portfolio website builder that dynamically showcases GitHub repositories, user statistics, and technical skills with custom metadata for search visibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
